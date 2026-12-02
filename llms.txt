@@ -1,0 +1,29 @@
+# Eintrag Null / Entry Zero
+
+> A free novel in German and English by Martin U G P, published under the workshop label The Symbios Butterfly Lab (TSBL). It follows four generations of one family between 2029 and 2100, in a world that finds a new operating system: the Federation, a post-monetary order. The novel is fiction; the world it plays in is derived from real reports and research. Licence: CC BY-NC-SA 4.0.
+
+The Federation counts what is consumed (working hours, kilowatt hours, hectares, tonnes), not what it costs. It is a network of places without a commanding centre. What a person needs in order to live hangs on no condition. Success is reported in six fields that are never merged into one number. The design draws on the Global Justice Report 2026 (World Inequality Lab), the technical white paper of the Integral Collective (an open civil-society design, not a peer-reviewed study), the Roadmap for Eradicating Poverty Beyond Growth (2026) and, as a physical grid, the IPCC pathway SSP1-2.6. Nothing in it is a forecast. Each of its ten principles carries an assessment: supported, to be settled in a laboratory, or not testable.
+
+## Canonical texts
+
+- [Entry Zero (novel, English, v0.1)](https://doi.org/10.5281/zenodo.23363088): DOI 10.5281/zenodo.23363088 · ISBN 978-3-9526681-4-6
+- [The Foundation of a Post-Monetary World (the papers to Entry Zero, English, v0.5)](https://doi.org/10.5281/zenodo.23360925): DOI 10.5281/zenodo.23360925 · manifesto, assessment, measurement, concordance, sources
+- [Eintrag Null (novel, German, v0.1) and Das Fundament einer post-monetären Welt (German, v0.13)](https://entryzero.vercel.app/?lang=de): PDF and EPUB downloads on the website · ISBN 978-3-9526681-0-8
+
+## On the website
+
+- [Entry Zero — the book](https://entryzero.vercel.app/?lang=en): downloads, print editions, audiobook (German)
+- [The Manifesto: ten points](https://entryzero.vercel.app/?tab=manifest&lang=en): the Federation's principles, each with its assessment
+- [What Holds](https://entryzero.vercel.app/?tab=traegt&lang=en): what is supported by research, what only a laboratory can show, what none can answer
+- [What is enough / Das Genug](https://entryzero.vercel.app/das-genug/): a short browser game set in the world of the novel
+
+## Optional
+
+- [Substack](https://martinugp.substack.com): essays by Martin U G P, in English
+- Contact: entry.zero@proton.me
+
+## Disclosure
+
+With an AI language model the existing was reordered and put into words; the telling and the deciding were done by a human being.
+
+llms.txt v0.1 · 2026-12-02

@@ -1,0 +1,64 @@
+# CITATION.cff — eintragnull/entryzero
+# Fassung v0.1 · 2026-12-02
+# Dieses Repository enthaelt die Webseite und das Spiel «Das Genug».
+# Zitiert werden soll der Roman: siehe preferred-citation (DOI).
+cff-version: 1.2.0
+message: "To cite the novel, please use its DOI (preferred-citation below). This repository holds the website and the game 'What is enough' (Das Genug)."
+title: "Eintrag Null / Entry Zero: website and game"
+type: software
+authors:
+  - name: "Martin U G P"
+    email: entry.zero@proton.me
+    website: "https://martinugp.substack.com"
+license: CC-BY-NC-SA-4.0
+url: "https://entryzero.vercel.app/"
+repository-code: "https://github.com/eintragnull/entryzero"
+keywords:
+  - novel
+  - post-monetary
+  - post-growth
+  - degrowth
+  - Global Justice Report 2026
+  - The Symbios Butterfly Lab
+preferred-citation:
+  type: book
+  title: "Entry Zero"
+  authors:
+    - name: "Martin U G P"
+  publisher:
+    name: "The Symbios Butterfly Lab (TSBL)"
+  year: 2026
+  version: "v0.1"
+  doi: "10.5281/zenodo.23363088"
+  isbn: "978-3-9526681-4-6"
+  languages:
+    - en
+  license: CC-BY-NC-SA-4.0
+  url: "https://doi.org/10.5281/zenodo.23363088"
+references:
+  - type: book
+    title: "The Foundation of a Post-Monetary World: assessed, laid open, told. The Papers to Entry Zero"
+    authors:
+      - name: "Martin U G P"
+    publisher:
+      name: "The Symbios Butterfly Lab (TSBL)"
+    year: 2026
+    version: "v0.5"
+    doi: "10.5281/zenodo.23360925"
+    languages:
+      - en
+    license: CC-BY-NC-SA-4.0
+    url: "https://doi.org/10.5281/zenodo.23360925"
+  - type: book
+    title: "Eintrag Null"
+    authors:
+      - name: "Martin U G P"
+    publisher:
+      name: "The Symbios Butterfly Lab (TSBL)"
+    year: 2026
+    version: "v0.1"
+    isbn: "978-3-9526681-0-8"
+    languages:
+      - de
+    license: CC-BY-NC-SA-4.0
+    url: "https://entryzero.vercel.app/?lang=de"

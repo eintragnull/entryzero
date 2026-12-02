@@ -2,9 +2,61 @@
 <!--
   ================================================================
   entryzero.vercel.app — index.html
-  Fassung:  v0.71 ·  2026-11-21
+  Fassung:  v0.74 ·  2026-12-02
   Grundlage: Webseiten_Texte_DE_v0_16 · Webseiten_Texte_EN_v0_14
              Proton_Linkliste_v0_4 · Begleittext_Web_Landschaft_v0_2
+
+  Aenderungen v0.73 -> v0.74 (Sitzung 02.12.2026, Beschluss Martin):
+  MANIFEST, Uebersicht Zeile 3, Spalte «In der Foederation»: stand
+  woertlich gleich wie der Titel. Jetzt der Satz aus dem Manifest-Text:
+  «Niemand muss arbeiten, um essen zu koennen.» EN parallel: «No one has
+  to work in order to eat.» (ebenfalls aus dem Manifest-Text, Punkt 3).
+
+  Aenderungen v0.72 -> v0.73 (Sitzung 02.12.2026, Beschluss Martin):
+  (1) MANIFEST, EBENE 1: «Die zehn Grundsaetze auf einen Blick» ersetzt die
+      Titelliste «Die zehn Punkte». Je Grundsatz: voller Manifest-Titel (Link
+      zum Punkt), Heute, In der Foederation, Einstufung (Etiketten oeffnen
+      die Pruefung wie an den Punkten). Texte woertlich aus TSBL_Webseite_
+      Grundsaetze_auf_einen_Blick_DE_EN_v0_1.md; Entscheide Martin: volle
+      Manifest-Titel, Zeile 8 «Kurs auf rund vier Grad», Zeile 2 mit Markt.
+      Desktop drei Spalten, Telefon gestapelt mit Spaltennamen je Zelle.
+      Neuer Anker g-offen in «Was traegt» («Was kein Labor beantworten
+      kann») als Ziel der Fusszeile der Uebersicht.
+  (2) PRUEFUNGS-DIALOG (Etiketten im Manifest): Begruendung und Notiz kommen
+      jetzt aus der Seite «Was traegt» (Aufklapper «Begruendung lesen»),
+      nicht mehr aus einer zweiten Kopie im Skript. Vorher woertlich
+      verglichen: alle 20 Texte (10 Grundsaetze x DE/EN) gleich. Behebt
+      elf sichtbare Markdown-Sternchen im Dialog (z. B. *nicht*).
+  (3) GRUNDLAGEN: Karte 3 «Das Fundament» ergaenzt (fuehrt zum Sammelband);
+      die Karten zaehlen jetzt 1-2-3-4 wie die Kapitel des Bandes. Kartentext
+      aus dem bestehenden Satz in «Was traegt». Einleitungssatz angepasst.
+      Die Aufklapper «Punkt N im Manifest lesen» in «Was traegt» bleiben
+      (Entscheid Martin).
+  (4) WAS TRAEGT, «Was ein Labor messen muesste»: zehn Listeneintraege (je
+      fuenf DE/EN) trugen am Ende des Leitbegriffs ein sichtbares «**»
+      (Markdown-Rest). Leitbegriff jetzt fett; Wortlaut unveraendert.
+  (5) JSON-LD: Datum Sammelband EN 2026-08-13 -> 2026-09-01 (Zenodo
+      nachgefuehrt von Martin, 02.12.2026).
+
+  Aenderungen v0.71 -> v0.72 (Sitzung 02.12.2026, Beschluss Martin:
+  «Ebene 2 umsetzen», Werkstattnotiz Same im Netz v0.2, Stufe A auf der Seite):
+  (1) JSON-LD neu gegliedert: das Werk «Eintrag Null / Entry Zero» mit fuenf
+      Ausgaben (E-Book DE 978-3-9526681-0-8, Druck DE 978-3-6969-2488-1,
+      Hoerbuch DE 978-3-9526681-3-9, E-Book EN 978-3-9526681-4-6 mit DOI
+      10.5281/zenodo.23363088, Druck EN 978-3-9526681-5-3) und der Sammelband
+      «Das Fundament einer post-monetaeren Welt» mit zwei Ausgaben (DE v0.13,
+      EN v0.5 mit DOI 10.5281/zenodo.23360925). ISBN-Zuordnung aus Impressum
+      v0.20 und build_print_v0_26.py; DOI und Daten aus den Zenodo-Eintraegen
+      (Roman 10.07.2026, Sammelband 13.08.2026). Person: sameAs Substack.
+  (2) DAS BUCH / Herunterladen: unter der englischen Ausgabe (DE- und EN-
+      Liste) ein dritter Link auf den Zenodo-Eintrag (DOI-Adresse).
+  (3) GRUNDLAGEN / Sammelband: Link auf den Zenodo-Eintrag des englischen
+      Bandes (DE: «Englische Ausgabe bei Zenodo», EN: zweiter Link).
+  (4) FUSSZEILE: Link «Substack» (martinugp.substack.com), rel="me".
+  Ausserhalb dieser Datei neu: llms.txt v0.1, CITATION.cff v0.1;
+  nachgefuehrt: sitemap.xml v0.2 (lastmod, /das-genug/).
+  Bewusst NICHT gebaut: /.well-known/tdmrep.json (Entscheid E2 offen; die
+  tolino-Druckfassung DE traegt einen TDM-Vorbehalt nach §44b UrhG).
 
   Aenderungen v0.70 -> v0.71 (Sitzung 21.11.2026, Beschluss Martin):
   WIE DAS SPIEL GEMACHT IST: «keine Cookies» las sich wie ein Widerspruch
@@ -983,9 +1035,9 @@
     <meta property="twitter:image" content="https://entryzero.vercel.app/book-on-table-og.png">
     <meta property="twitter:image:alt" content="Eintrag Null / Entry Zero — das gedruckte Buch auf einem Tisch">
 
-    <!-- Strukturierte JSON-LD Daten. Angaben belegt aus Impressum v0.9
-         (1. Auflage · 2026 · v0.1 · CC BY-NC-SA 4.0). ISBN dort noch
-         Platzhalter und darum hier nicht gefuehrt. -->
+    <!-- Strukturierte JSON-LD Daten (v0.72). ISBN-Zuordnung aus Impressum
+         v0.20 / build_print_v0_26.py; DOI und Daten aus den Zenodo-Eintraegen.
+         Das Werk und der Sammelband tragen ihre Ausgaben als workExample. -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -995,14 +1047,25 @@
           "@id": "https://entryzero.vercel.app/#webseite",
           "url": "https://entryzero.vercel.app/",
           "name": "Eintrag Null / Entry Zero",
-          "inLanguage": ["de", "en"],
-          "about": { "@id": "https://entryzero.vercel.app/#buch" },
-          "publisher": { "@id": "https://entryzero.vercel.app/#tsbl" }
+          "inLanguage": [
+            "de",
+            "en"
+          ],
+          "about": {
+            "@id": "https://entryzero.vercel.app/#buch"
+          },
+          "publisher": {
+            "@id": "https://entryzero.vercel.app/#tsbl"
+          }
         },
         {
           "@type": "Person",
           "@id": "https://entryzero.vercel.app/#autor",
-          "name": "Martin U G P"
+          "name": "Martin U G P",
+          "url": "https://entryzero.vercel.app/",
+          "sameAs": [
+            "https://martinugp.substack.com"
+          ]
         },
         {
           "@type": "Organization",
@@ -1018,17 +1081,62 @@
           "alternateName": "Entry Zero",
           "url": "https://entryzero.vercel.app/",
           "image": "https://entryzero.vercel.app/book-on-table-og.png",
-          "author": { "@id": "https://entryzero.vercel.app/#autor" },
-          "publisher": { "@id": "https://entryzero.vercel.app/#tsbl" },
-          "copyrightHolder": { "@id": "https://entryzero.vercel.app/#autor" },
-          "datePublished": "2026",
+          "author": {
+            "@id": "https://entryzero.vercel.app/#autor"
+          },
+          "publisher": {
+            "@id": "https://entryzero.vercel.app/#tsbl"
+          },
+          "copyrightHolder": {
+            "@id": "https://entryzero.vercel.app/#autor"
+          },
+          "datePublished": "2026-07-10",
           "copyrightYear": 2026,
           "bookEdition": "1. Auflage · v0.1",
-          "inLanguage": ["de", "en"],
-          "bookFormat": "https://schema.org/EBook",
+          "inLanguage": [
+            "de",
+            "en"
+          ],
           "isAccessibleForFree": true,
           "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
           "description": "Ein Roman über vier Generationen einer Familie zwischen 2029 und 2100 — von der kanadischen Pazifikküste über die Alpen bis nach Costa Rica.",
+          "workExample": [
+            {
+              "@id": "https://entryzero.vercel.app/#ebook-de"
+            },
+            {
+              "@id": "https://entryzero.vercel.app/#druck-de"
+            },
+            {
+              "@id": "https://entryzero.vercel.app/#hoerbuch-de"
+            },
+            {
+              "@id": "https://entryzero.vercel.app/#ebook-en"
+            },
+            {
+              "@id": "https://entryzero.vercel.app/#druck-en"
+            }
+          ]
+        },
+        {
+          "@type": "Book",
+          "@id": "https://entryzero.vercel.app/#ebook-de",
+          "name": "Eintrag Null",
+          "inLanguage": "de",
+          "bookFormat": "https://schema.org/EBook",
+          "author": {
+            "@id": "https://entryzero.vercel.app/#autor"
+          },
+          "publisher": {
+            "@id": "https://entryzero.vercel.app/#tsbl"
+          },
+          "exampleOfWork": {
+            "@id": "https://entryzero.vercel.app/#buch"
+          },
+          "isbn": "9783952668108",
+          "bookEdition": "v0.1",
+          "isAccessibleForFree": true,
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
           "offers": {
             "@type": "Offer",
             "price": "0.00",
@@ -1036,6 +1144,171 @@
             "availability": "https://schema.org/InStock",
             "url": "https://entryzero.vercel.app/"
           }
+        },
+        {
+          "@type": "Book",
+          "@id": "https://entryzero.vercel.app/#druck-de",
+          "name": "Eintrag Null",
+          "inLanguage": "de",
+          "bookFormat": "https://schema.org/Paperback",
+          "author": {
+            "@id": "https://entryzero.vercel.app/#autor"
+          },
+          "publisher": {
+            "@id": "https://entryzero.vercel.app/#tsbl"
+          },
+          "exampleOfWork": {
+            "@id": "https://entryzero.vercel.app/#buch"
+          },
+          "isbn": "9783696924881",
+          "bookEdition": "v0.1"
+        },
+        {
+          "@type": "Book",
+          "@id": "https://entryzero.vercel.app/#hoerbuch-de",
+          "name": "Eintrag Null",
+          "inLanguage": "de",
+          "bookFormat": "https://schema.org/AudiobookFormat",
+          "author": {
+            "@id": "https://entryzero.vercel.app/#autor"
+          },
+          "publisher": {
+            "@id": "https://entryzero.vercel.app/#tsbl"
+          },
+          "exampleOfWork": {
+            "@id": "https://entryzero.vercel.app/#buch"
+          },
+          "isbn": "9783952668139",
+          "isAccessibleForFree": true,
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        },
+        {
+          "@type": "Book",
+          "@id": "https://entryzero.vercel.app/#ebook-en",
+          "name": "Entry Zero",
+          "inLanguage": "en",
+          "bookFormat": "https://schema.org/EBook",
+          "author": {
+            "@id": "https://entryzero.vercel.app/#autor"
+          },
+          "publisher": {
+            "@id": "https://entryzero.vercel.app/#tsbl"
+          },
+          "exampleOfWork": {
+            "@id": "https://entryzero.vercel.app/#buch"
+          },
+          "isbn": "9783952668146",
+          "bookEdition": "v0.1",
+          "datePublished": "2026-07-10",
+          "identifier": {
+            "@type": "PropertyValue",
+            "propertyID": "DOI",
+            "value": "10.5281/zenodo.23363088"
+          },
+          "sameAs": "https://doi.org/10.5281/zenodo.23363088",
+          "isAccessibleForFree": true,
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "offers": {
+            "@type": "Offer",
+            "price": "0.00",
+            "priceCurrency": "CHF",
+            "availability": "https://schema.org/InStock",
+            "url": "https://entryzero.vercel.app/"
+          }
+        },
+        {
+          "@type": "Book",
+          "@id": "https://entryzero.vercel.app/#druck-en",
+          "name": "Entry Zero",
+          "inLanguage": "en",
+          "bookFormat": "https://schema.org/Paperback",
+          "author": {
+            "@id": "https://entryzero.vercel.app/#autor"
+          },
+          "publisher": {
+            "@id": "https://entryzero.vercel.app/#tsbl"
+          },
+          "exampleOfWork": {
+            "@id": "https://entryzero.vercel.app/#buch"
+          },
+          "isbn": "9783952668153",
+          "bookEdition": "v0.1"
+        },
+        {
+          "@type": "Book",
+          "@id": "https://entryzero.vercel.app/#sammelband",
+          "name": "Das Fundament einer post-monetären Welt",
+          "alternateName": "The Foundation of a Post-Monetary World",
+          "author": {
+            "@id": "https://entryzero.vercel.app/#autor"
+          },
+          "publisher": {
+            "@id": "https://entryzero.vercel.app/#tsbl"
+          },
+          "copyrightYear": 2026,
+          "inLanguage": [
+            "de",
+            "en"
+          ],
+          "isAccessibleForFree": true,
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "about": {
+            "@id": "https://entryzero.vercel.app/#buch"
+          },
+          "description": "Die Papiere zu Eintrag Null in einem Band: Manifest, Was trägt, Das Fundament, Die Lebendige Bilanz, Versorgungskorb, Vergleichsstudie — mit Konkordanz, Glossar und Quellen.",
+          "workExample": [
+            {
+              "@id": "https://entryzero.vercel.app/#sammelband-de"
+            },
+            {
+              "@id": "https://entryzero.vercel.app/#sammelband-en"
+            }
+          ]
+        },
+        {
+          "@type": "Book",
+          "@id": "https://entryzero.vercel.app/#sammelband-de",
+          "name": "Das Fundament einer post-monetären Welt",
+          "inLanguage": "de",
+          "bookFormat": "https://schema.org/EBook",
+          "author": {
+            "@id": "https://entryzero.vercel.app/#autor"
+          },
+          "publisher": {
+            "@id": "https://entryzero.vercel.app/#tsbl"
+          },
+          "exampleOfWork": {
+            "@id": "https://entryzero.vercel.app/#sammelband"
+          },
+          "bookEdition": "v0.13",
+          "isAccessibleForFree": true,
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        },
+        {
+          "@type": "Book",
+          "@id": "https://entryzero.vercel.app/#sammelband-en",
+          "name": "The Foundation of a Post-Monetary World",
+          "inLanguage": "en",
+          "bookFormat": "https://schema.org/EBook",
+          "author": {
+            "@id": "https://entryzero.vercel.app/#autor"
+          },
+          "publisher": {
+            "@id": "https://entryzero.vercel.app/#tsbl"
+          },
+          "exampleOfWork": {
+            "@id": "https://entryzero.vercel.app/#sammelband"
+          },
+          "bookEdition": "v0.5",
+          "datePublished": "2026-09-01",
+          "identifier": {
+            "@type": "PropertyValue",
+            "propertyID": "DOI",
+            "value": "10.5281/zenodo.23360925"
+          },
+          "sameAs": "https://doi.org/10.5281/zenodo.23360925",
+          "isAccessibleForFree": true,
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
         }
       ]
     }
@@ -1486,6 +1759,59 @@
         .mp-body { flex: 1; }
         .mp-body h3 { margin: 0 0 8px 0; }
         .mp-body p { margin: 0; }
+
+        /* --- Manifest: «Die zehn Grundsaetze auf einen Blick» (v0.73) ---
+           Desktop: Titelzeile, darunter drei Spalten (Heute | Foederation |
+           Einstufung). Telefon: Zellen gestapelt, jede mit ihrem Spaltennamen.
+           Die Spaltennamen je Zelle bleiben auf dem Desktop fuer Screenreader
+           lesbar (nur visuell versteckt); die Kopfzeile ist aria-hidden. */
+        .gb {
+            margin: 0 0 40px 0; padding: 18px 22px 8px;
+            background: rgba(0, 0, 0, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 10px;
+        }
+        .gb h2 {
+            font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase;
+            color: var(--eb-muted); font-family: ui-sans-serif, system-ui, sans-serif;
+            font-weight: 600; margin: 0 0 6px 0; padding: 0; border: none;
+        }
+        .gb-lead, .gb-fuss { font-style: italic; color: var(--eb-muted); font-size: 0.95rem; margin: 0 0 14px 0; }
+        .gb-fuss { margin: 14px 0 12px 0; }
+        .gb-kopf, .gb-zellen {
+            display: grid; grid-template-columns: 1fr 1fr 0.9fr; column-gap: 20px;
+        }
+        .gb-kopf {
+            padding: 0 0 6px 30px; border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+            font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase;
+            color: var(--eb-muted); font-weight: 600; font-family: ui-sans-serif, system-ui, sans-serif;
+        }
+        .gb-liste { list-style: none; margin: 0; padding: 0; }
+        .gb-zeile { padding: 12px 0; border-bottom: 0.5px solid rgba(255, 255, 255, 0.10); }
+        .gb-zeile:last-child { border-bottom: none; }
+        .gb-titel { display: block; font-size: 1.02rem; line-height: 1.4; margin: 0 0 6px 0; }
+        .gb-n {
+            display: inline-block; min-width: 30px; font-family: Georgia, serif;
+            color: var(--primary); text-decoration: none;
+        }
+        .gb-zellen { padding-left: 30px; }
+        .gb-zelle { font-size: 0.93rem; line-height: 1.5; margin: 0; }
+        .gb-zellen .mk-row { margin-top: 0; gap: 6px; }
+        .gb-zellen .mk { font-size: 0.78rem; padding: 4px 10px; }
+        .gb-lab {
+            position: absolute; width: 1px; height: 1px; overflow: hidden;
+            clip: rect(0 0 0 0); white-space: nowrap;
+        }
+        @media (max-width: 680px) {
+            .gb { padding: 16px 14px 6px; }
+            .gb-kopf { display: none; }
+            .gb-zellen { display: block; padding-left: 0; }
+            .gb-zelle { margin: 0 0 8px 0; }
+            .gb-lab {
+                position: static; width: auto; height: auto; overflow: visible; clip: auto;
+                display: block; font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase;
+                color: var(--eb-muted); font-weight: 600; margin: 0 0 2px 0;
+            }
+        }
         .manifest-close {
             margin: 44px 0 0 0; padding: 26px 28px;
             background: rgba(0,0,0,0.55); border-radius: 8px;
@@ -2316,7 +2642,8 @@
                 <li>
                     <strong>Englische Ausgabe — Entry Zero</strong><br>
                     <a href="https://drive.proton.me/urls/0TH2F8WRKM#JjPXQ7yeIQdG" target="_blank" rel="noopener" class="download-link">PDF lesen / herunterladen — Letter</a><br>
-                    <a href="https://drive.proton.me/urls/9CDNGS1PR4#7K3ZcAVuyxJ1" target="_blank" rel="noopener" class="download-link">EPUB lesen / herunterladen — für eReader</a>
+                    <a href="https://drive.proton.me/urls/9CDNGS1PR4#7K3ZcAVuyxJ1" target="_blank" rel="noopener" class="download-link">EPUB lesen / herunterladen — für eReader</a><br>
+                    <a href="https://doi.org/10.5281/zenodo.23363088" target="_blank" rel="noopener" class="download-link">PDF bei Zenodo — dauerhaft archiviert, DOI 10.5281/zenodo.23363088</a>
                 </li>
             </ul>
             <!-- EN-Reihenfolge: englische Ausgabe zuerst -->
@@ -2324,7 +2651,8 @@
                 <li>
                     <strong>English edition — Entry Zero</strong><br>
                     <a href="https://drive.proton.me/urls/0TH2F8WRKM#JjPXQ7yeIQdG" target="_blank" rel="noopener" class="download-link">Read / download PDF — Letter</a><br>
-                    <a href="https://drive.proton.me/urls/9CDNGS1PR4#7K3ZcAVuyxJ1" target="_blank" rel="noopener" class="download-link">Read / download EPUB — for eReaders</a>
+                    <a href="https://drive.proton.me/urls/9CDNGS1PR4#7K3ZcAVuyxJ1" target="_blank" rel="noopener" class="download-link">Read / download EPUB — for eReaders</a><br>
+                    <a href="https://doi.org/10.5281/zenodo.23363088" target="_blank" rel="noopener" class="download-link">PDF at Zenodo — permanently archived, DOI 10.5281/zenodo.23363088</a>
                 </li>
                 <li>
                     <strong>German edition — Eintrag Null</strong><br>
@@ -2438,10 +2766,12 @@
                 <br>
                 <a class="lang-de download-link" href="https://drive.proton.me/urls/MYJK6M7V4G#hrB5Cmzv1KfZ" target="_blank" rel="noopener" style="display:inline-block; margin-top:8px;">PDF lesen / herunterladen — Der Sammelband (deutsch)</a>
                 <a class="lang-en hidden download-link" href="https://drive.proton.me/urls/E27AT68CPW#ZlPcNn1vuv1z" target="_blank" rel="noopener" style="display:inline-block; margin-top:8px;">Read / download PDF — The collected volume (English)</a>
+                <br class="lang-de"><a class="lang-de download-link" href="https://doi.org/10.5281/zenodo.23360925" target="_blank" rel="noopener" style="display:inline-block; margin-top:4px;">Englische Ausgabe bei Zenodo — dauerhaft archiviert, DOI 10.5281/zenodo.23360925</a>
+                <br class="lang-en hidden"><a class="lang-en hidden download-link" href="https://doi.org/10.5281/zenodo.23360925" target="_blank" rel="noopener" style="display:inline-block; margin-top:4px;">PDF at Zenodo — permanently archived, DOI 10.5281/zenodo.23360925</a>
             </div>
 
-            <p class="lang-de">Drei Papiere sind zusätzlich hier auf der Webseite lesbar — geordnet vom Zugänglichen zum Technischen: Das Manifest behauptet, «Was trägt» prüft, «Die Lebendige Bilanz» misst.</p>
-            <p class="lang-en hidden">Three papers can also be read here on the website — ordered from the accessible to the technical: the manifesto claims, «What Holds» examines, «The Living Balance» measures.</p>
+            <p class="lang-de">Die ersten vier Kapitel des Bandes, geordnet vom Zugänglichen zum Technischen: Das Manifest behauptet, «Was trägt» prüft, «Das Fundament» begründet, «Die Lebendige Bilanz» misst. Drei davon sind zusätzlich hier auf der Webseite lesbar.</p>
+            <p class="lang-en hidden">The first four chapters of the volume, ordered from the accessible to the technical: the manifesto claims, «What Holds» examines, «The Foundation» argues, «The Living Balance» measures. Three of them can also be read here on the website.</p>
 
             <div class="reihe">
 
@@ -2465,6 +2795,18 @@
                         <p class="rk-text lang-en hidden">What of the ten points is supported by research, what only a laboratory can show, and what even that cannot answer. In plain language, with the sources alongside.</p>
                         <p class="rk-zugang">
                             <a class="inline-link" href="#" onclick="switchTab('traegt'); return false;"><span class="lang-de">Auf dieser Webseite lesen →</span><span class="lang-en hidden">Read on this website →</span></a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="reihe-karte">
+                    <span class="rk-nr">3</span>
+                    <div class="rk-body">
+                        <h3 class="rk-titel"><span class="lang-de">Das Fundament</span><span class="lang-en hidden">The Foundation</span></h3>
+                        <p class="rk-text lang-de">Zwei der drei härtesten Fragen, in voller Tiefe: warum es so schwer ist, ohne Preise zu rechnen, und wie eine Obergrenze für die Erde gerecht verteilt werden könnte — die «Aggregationslücke».</p>
+                        <p class="rk-text lang-en hidden">Two of the three hardest questions, argued in full depth: why it is so difficult to reckon without prices, and how a ceiling for the Earth might be fairly distributed — the «aggregation gap».</p>
+                        <p class="rk-zugang">
+                            <a class="inline-link" href="#" onclick="goToSection('grundlagen','g-sammelband'); return false;"><span class="lang-de">Im Sammelband lesen, Kapitel 3 →</span><span class="lang-en hidden">Read in the collected volume, chapter 3 →</span></a>
                         </p>
                     </div>
                 </div>
@@ -2911,36 +3253,182 @@
             <p class="lang-de">Die Antwort verlangt eine Reise in die Zukunft. Reisen Sie mit — ins Jahr 2100, in eine Welt, die ein neues Betriebssystem gefunden hat. Es heisst Föderation. Die zehn Punkte, die folgen, sind seine Grundsätze: was es misst, wie es entscheidet, wovon es lebt und was Erde und Menschen davon haben.</p>
             <p class="lang-en hidden">The answer requires a journey into the future. Come along — to the year 2100, to a world that has found a new operating system. It is called the Federation. The ten points that follow are its principles: what it measures, how it decides, what it lives on, and what the Earth and its people gain from it.</p>
 
-            <nav class="page-toc lang-de" aria-label="Die zehn Punkte">
-                <h2>Die zehn Punkte</h2>
-                <ol class="manifest-overview">
-                    <li><a class="inline-link" href="#m1">1. Ein Preis hat kein Sinnesorgan für die Erde.</a></li>
-                    <li><a class="inline-link" href="#m2">2. Sie ist kein Staat. Sie ist ein Netz aus Orten.</a></li>
-                    <li><a class="inline-link" href="#m3">3. Das Lebensnotwendige hängt an keiner Bedingung.</a></li>
-                    <li><a class="inline-link" href="#m4">4. Der Korb sichert nicht das Minimum, sondern das Genug.</a></li>
-                    <li><a class="inline-link" href="#m5">5. Erfolg wird berichtet, nicht benotet.</a></li>
-                    <li><a class="inline-link" href="#m6">6. Hilfe braucht kein Geld, nur Sichtbarkeit.</a></li>
-                    <li><a class="inline-link" href="#m7">7. Der Übergang wird von einem Fonds getragen, der sich selbst abschafft.</a></li>
-                    <li><a class="inline-link" href="#m8">8. Was die Erde davon hat.</a></li>
-                    <li><a class="inline-link" href="#m9">9. Was die Menschen davon haben.</a></li>
-                    <li><a class="inline-link" href="#m10">10. Sie wächst Knoten für Knoten — über vier Generationen.</a></li>
+            <section class="gb lang-de" aria-labelledby="gb-h-de">
+                <h2 id="gb-h-de">Die zehn Grundsätze auf einen Blick</h2>
+                <p class="gb-lead">Was heute gilt — und was in der Föderation anders ist. Jede Zeile führt zum Grundsatz und zu seiner Prüfung.</p>
+                <div class="gb-kopf" aria-hidden="true"><span>Heute</span><span>In der Föderation</span><span>Einstufung</span></div>
+                <ol class="gb-liste">
+                    <li class="gb-zeile">
+                        <a class="gb-titel inline-link" href="#m1"><span class="gb-n">1</span>Ein Preis hat kein Sinnesorgan für die Erde.</a>
+                        <div class="gb-zellen">
+                            <p class="gb-zelle"><span class="gb-lab">Heute</span>Der Preis entscheidet — Holz aus Raubbau und aus gepflegtem Wald können gleich viel kosten.</p>
+                            <p class="gb-zelle"><span class="gb-lab">In der Föderation</span>Gezählt wird, was verbraucht wird: Stunden, Kilowattstunden, Hektaren, Tonnen.</p>
+                            <div class="gb-zelle"><span class="gb-lab">Einstufung</span><div class="mk-row"><button type="button" aria-haspopup="dialog" class="mk mk-belegt" onclick="openTraegt(1)">belegt</button></div></div>
+                        </div>
+                    </li>
+                    <li class="gb-zeile">
+                        <a class="gb-titel inline-link" href="#m2"><span class="gb-n">2</span>Sie ist kein Staat. Sie ist ein Netz aus Orten.</a>
+                        <div class="gb-zellen">
+                            <p class="gb-zelle"><span class="gb-lab">Heute</span>Entschieden wird zentral im Staat oder anonym im Markt.</p>
+                            <p class="gb-zelle"><span class="gb-lab">In der Föderation</span>Ein Netz aus Orten, ohne befehlende Mitte.</p>
+                            <div class="gb-zelle"><span class="gb-lab">Einstufung</span><div class="mk-row"><button type="button" aria-haspopup="dialog" class="mk mk-belegt" onclick="openTraegt(2)">Bauprinzip belegt</button><button type="button" aria-haspopup="dialog" class="mk mk-im-labor" onclick="openTraegt(2)">Ob es im Grossen trägt: im Labor zu klären</button></div></div>
+                        </div>
+                    </li>
+                    <li class="gb-zeile">
+                        <a class="gb-titel inline-link" href="#m3"><span class="gb-n">3</span>Das Lebensnotwendige hängt an keiner Bedingung.</a>
+                        <div class="gb-zellen">
+                            <p class="gb-zelle"><span class="gb-lab">Heute</span>Das Auskommen hängt an der Erwerbsarbeit oder an den Bedingungen der Sozialhilfe.</p>
+                            <p class="gb-zelle"><span class="gb-lab">In der Föderation</span>Niemand muss arbeiten, um essen zu können.</p>
+                            <div class="gb-zelle"><span class="gb-lab">Einstufung</span><div class="mk-row"><button type="button" aria-haspopup="dialog" class="mk mk-belegt" onclick="openTraegt(3)">belegt für Einzelpersonen und mittlere Fristen</button><button type="button" aria-haspopup="dialog" class="mk mk-im-labor" onclick="openTraegt(3)">Langzeitwirkung auf ganze Gemeinschaften: im Labor zu klären</button></div></div>
+                        </div>
+                    </li>
+                    <li class="gb-zeile">
+                        <a class="gb-titel inline-link" href="#m4"><span class="gb-n">4</span>Der Korb sichert nicht das Minimum, sondern das Genug.</a>
+                        <div class="gb-zellen">
+                            <p class="gb-zelle"><span class="gb-lab">Heute</span>Die Sozialhilfe sichert das Minimum; nach oben gibt es keine Grenze.</p>
+                            <p class="gb-zelle"><span class="gb-lab">In der Föderation</span>Der Korb sichert das Genug — unter einer Obergrenze für die Erde.</p>
+                            <div class="gb-zelle"><span class="gb-lab">Einstufung</span><div class="mk-row"><button type="button" aria-haspopup="dialog" class="mk mk-belegt" onclick="openTraegt(4)">belegt als Konzept und Grössenordnung</button><button type="button" aria-haspopup="dialog" class="mk mk-im-labor" onclick="openTraegt(4)">Wie der Korb konkret aussieht und ob Menschen eine Obergrenze akzeptieren: im Labor zu klären</button></div></div>
+                        </div>
+                    </li>
+                    <li class="gb-zeile">
+                        <a class="gb-titel inline-link" href="#m5"><span class="gb-n">5</span>Erfolg wird berichtet, nicht benotet.</a>
+                        <div class="gb-zellen">
+                            <p class="gb-zelle"><span class="gb-lab">Heute</span>Eine einzige Zahl, das Bruttoinlandsprodukt, misst den Erfolg.</p>
+                            <p class="gb-zelle"><span class="gb-lab">In der Föderation</span>Sechs Felder nebeneinander, nie verrechnet; kein Knoten wird gegen einen anderen gereiht.</p>
+                            <div class="gb-zelle"><span class="gb-lab">Einstufung</span><div class="mk-row"><button type="button" aria-haspopup="dialog" class="mk mk-belegt" onclick="openTraegt(5)">belegt als Messmethode</button><button type="button" aria-haspopup="dialog" class="mk mk-im-labor" onclick="openTraegt(5)">Ob sie zur Steuerung taugt: im Labor zu klären</button></div></div>
+                        </div>
+                    </li>
+                    <li class="gb-zeile">
+                        <a class="gb-titel inline-link" href="#m6"><span class="gb-n">6</span>Hilfe braucht kein Geld, nur Sichtbarkeit.</a>
+                        <div class="gb-zellen">
+                            <p class="gb-zelle"><span class="gb-lab">Heute</span>Bedarf wird erst sichtbar, wenn jemand ihn bezahlen kann.</p>
+                            <p class="gb-zelle"><span class="gb-lab">In der Föderation</span>Mangel wird offen angezeigt; andere Orte helfen mit Material und Arbeit — ohne Schuld.</p>
+                            <div class="gb-zelle"><span class="gb-lab">Einstufung</span><div class="mk-row"><button type="button" aria-haspopup="dialog" class="mk mk-belegt" onclick="openTraegt(6)">im Kleinen belegt</button><button type="button" aria-haspopup="dialog" class="mk mk-im-labor" onclick="openTraegt(6)">Im Grossen die offenste Frage des ganzen Entwurfs</button></div></div>
+                        </div>
+                    </li>
+                    <li class="gb-zeile">
+                        <a class="gb-titel inline-link" href="#m7"><span class="gb-n">7</span>Der Übergang wird von einem Fonds getragen, der sich selbst abschafft.</a>
+                        <div class="gb-zellen">
+                            <p class="gb-zelle"><span class="gb-lab">Heute</span>Infrastruktur gehört Eigentümern, die Rendite erwarten.</p>
+                            <p class="gb-zelle"><span class="gb-lab">In der Föderation</span>Ein Fonds wandelt Kapital unwiderruflich in Gemeingut — und schafft sich dann selbst ab.</p>
+                            <div class="gb-zelle"><span class="gb-lab">Einstufung</span><div class="mk-row"><button type="button" aria-haspopup="dialog" class="mk mk-belegt" onclick="openTraegt(7)">Bausteine belegt</button><button type="button" aria-haspopup="dialog" class="mk mk-im-labor" onclick="openTraegt(7)">Grössenordnung und Kapitalbeschaffung: im Labor zu klären</button></div></div>
+                        </div>
+                    </li>
+                    <li class="gb-zeile">
+                        <a class="gb-titel inline-link" href="#m8"><span class="gb-n">8</span>Was die Erde davon hat.</a>
+                        <div class="gb-zellen">
+                            <p class="gb-zelle"><span class="gb-lab">Heute</span>Kurs auf rund vier Grad Erwärmung.</p>
+                            <p class="gb-zelle"><span class="gb-lab">In der Föderation</span>1,8 Grad im Jahr 2100, Wälder auf dem Stand von 1900.</p>
+                            <div class="gb-zelle"><span class="gb-lab">Einstufung</span><div class="mk-row"><button type="button" aria-haspopup="dialog" class="mk mk-belegt" onclick="openTraegt(8)">Zielgrössen belegt als ehrgeiziges, deklariertes Szenario</button><button type="button" aria-haspopup="dialog" class="mk mk-nicht-testbar" onclick="openTraegt(8)">Der Verteilungsschlüssel: nicht im Labor testbar</button></div></div>
+                        </div>
+                    </li>
+                    <li class="gb-zeile">
+                        <a class="gb-titel inline-link" href="#m9"><span class="gb-n">9</span>Was die Menschen davon haben.</a>
+                        <div class="gb-zellen">
+                            <p class="gb-zelle"><span class="gb-lab">Heute</span>Rund 2100 Arbeitsstunden pro Erwerbstätigem und Jahr, weltweit gemittelt.</p>
+                            <p class="gb-zelle"><span class="gb-lab">In der Föderation</span>Rund 1000 — Produktivitätsgewinne fliessen in Zeit, nicht in Konsum.</p>
+                            <div class="gb-zelle"><span class="gb-lab">Einstufung</span><div class="mk-row"><button type="button" aria-haspopup="dialog" class="mk mk-belegt" onclick="openTraegt(9)">Richtung belegt</button><button type="button" aria-haspopup="dialog" class="mk mk-im-labor" onclick="openTraegt(9)">Der Zielwert: im Labor zu klären</button></div></div>
+                        </div>
+                    </li>
+                    <li class="gb-zeile">
+                        <a class="gb-titel inline-link" href="#m10"><span class="gb-n">10</span>Sie wächst Knoten für Knoten — über vier Generationen.</a>
+                        <div class="gb-zellen">
+                            <p class="gb-zelle"><span class="gb-lab">Heute</span>Systemwechsel gelten als Sache von Beschlüssen oder Umbrüchen.</p>
+                            <p class="gb-zelle"><span class="gb-lab">In der Föderation</span>Freiwillig, jederzeit verlassbar, ohne Investorenschutz — über vier Generationen.</p>
+                            <div class="gb-zelle"><span class="gb-lab">Einstufung</span><div class="mk-row"><button type="button" aria-haspopup="dialog" class="mk mk-belegt" onclick="openTraegt(10)">Methode belegt</button><button type="button" aria-haspopup="dialog" class="mk mk-im-labor" onclick="openTraegt(10)">Vier Generationen: im Labor zu klären, historisch belastet</button></div></div>
+                        </div>
+                    </li>
                 </ol>
-            </nav>
-            <nav class="page-toc lang-en hidden" aria-label="The ten points">
-                <h2>The ten points</h2>
-                <ol class="manifest-overview">
-                    <li><a class="inline-link" href="#m1">1. A price has no sense organ for the Earth.</a></li>
-                    <li><a class="inline-link" href="#m2">2. It is not a state. It is a network of places.</a></li>
-                    <li><a class="inline-link" href="#m3">3. The necessities of life hang on no condition.</a></li>
-                    <li><a class="inline-link" href="#m4">4. The basket secures not the minimum, but the Enough.</a></li>
-                    <li><a class="inline-link" href="#m5">5. Success is reported, not graded.</a></li>
-                    <li><a class="inline-link" href="#m6">6. Help needs no money, only visibility.</a></li>
-                    <li><a class="inline-link" href="#m7">7. The transition is carried by a fund that abolishes itself.</a></li>
-                    <li><a class="inline-link" href="#m8">8. What the Earth gains.</a></li>
-                    <li><a class="inline-link" href="#m9">9. What the people gain.</a></li>
-                    <li><a class="inline-link" href="#m10">10. It grows node by node — across four generations.</a></li>
+                <p class="gb-fuss">Keiner der zehn Grundsätze ist nach heutigem Wissen widerlegt. Drei Fragen kann auch kein Labor beantworten — sie stehen in «<a href="#" class="inline-link" onclick="goToSection('traegt','g-offen'); return false;">Was trägt</a>».</p>
+            </section>
+            <section class="gb lang-en hidden" aria-labelledby="gb-h-en">
+                <h2 id="gb-h-en">The ten principles at a glance</h2>
+                <p class="gb-lead">What holds today — and what is different in the Federation. Each row leads to the principle and to its examination.</p>
+                <div class="gb-kopf" aria-hidden="true"><span>Today</span><span>In the Federation</span><span>Assessment</span></div>
+                <ol class="gb-liste">
+                    <li class="gb-zeile">
+                        <a class="gb-titel inline-link" href="#m1"><span class="gb-n">1</span>A price has no sense organ for the Earth.</a>
+                        <div class="gb-zellen">
+                            <p class="gb-zelle"><span class="gb-lab">Today</span>Price decides — timber from a plundered forest and from a tended one can cost the same.</p>
+                            <p class="gb-zelle"><span class="gb-lab">In the Federation</span>What is counted is what is consumed: hours, kilowatt hours, hectares, tonnes.</p>
+                            <div class="gb-zelle"><span class="gb-lab">Assessment</span><div class="mk-row"><button type="button" aria-haspopup="dialog" class="mk mk-belegt" onclick="openTraegt(1)">supported</button></div></div>
+                        </div>
+                    </li>
+                    <li class="gb-zeile">
+                        <a class="gb-titel inline-link" href="#m2"><span class="gb-n">2</span>It is not a state. It is a network of places.</a>
+                        <div class="gb-zellen">
+                            <p class="gb-zelle"><span class="gb-lab">Today</span>Decisions are made centrally by the state or anonymously by the market.</p>
+                            <p class="gb-zelle"><span class="gb-lab">In the Federation</span>A network of places, with no commanding centre.</p>
+                            <div class="gb-zelle"><span class="gb-lab">Assessment</span><div class="mk-row"><button type="button" aria-haspopup="dialog" class="mk mk-belegt" onclick="openTraegt(2)">building principle supported</button><button type="button" aria-haspopup="dialog" class="mk mk-im-labor" onclick="openTraegt(2)">Whether it holds at scale: to be settled in a laboratory</button></div></div>
+                        </div>
+                    </li>
+                    <li class="gb-zeile">
+                        <a class="gb-titel inline-link" href="#m3"><span class="gb-n">3</span>The necessities of life hang on no condition.</a>
+                        <div class="gb-zellen">
+                            <p class="gb-zelle"><span class="gb-lab">Today</span>A livelihood depends on paid work or on the conditions of social assistance.</p>
+                            <p class="gb-zelle"><span class="gb-lab">In the Federation</span>No one has to work in order to eat.</p>
+                            <div class="gb-zelle"><span class="gb-lab">Assessment</span><div class="mk-row"><button type="button" aria-haspopup="dialog" class="mk mk-belegt" onclick="openTraegt(3)">supported for individuals and medium terms</button><button type="button" aria-haspopup="dialog" class="mk mk-im-labor" onclick="openTraegt(3)">Long-term effect on whole communities: to be settled in a laboratory</button></div></div>
+                        </div>
+                    </li>
+                    <li class="gb-zeile">
+                        <a class="gb-titel inline-link" href="#m4"><span class="gb-n">4</span>The basket secures not the minimum, but the Enough.</a>
+                        <div class="gb-zellen">
+                            <p class="gb-zelle"><span class="gb-lab">Today</span>Social assistance secures the minimum; there is no limit above.</p>
+                            <p class="gb-zelle"><span class="gb-lab">In the Federation</span>The basket secures the Enough — beneath a ceiling for the Earth.</p>
+                            <div class="gb-zelle"><span class="gb-lab">Assessment</span><div class="mk-row"><button type="button" aria-haspopup="dialog" class="mk mk-belegt" onclick="openTraegt(4)">supported as concept and order of magnitude</button><button type="button" aria-haspopup="dialog" class="mk mk-im-labor" onclick="openTraegt(4)">What the basket looks like in detail, and whether people accept a ceiling: to be settled in a laboratory</button></div></div>
+                        </div>
+                    </li>
+                    <li class="gb-zeile">
+                        <a class="gb-titel inline-link" href="#m5"><span class="gb-n">5</span>Success is reported, not graded.</a>
+                        <div class="gb-zellen">
+                            <p class="gb-zelle"><span class="gb-lab">Today</span>A single figure, gross domestic product, measures success.</p>
+                            <p class="gb-zelle"><span class="gb-lab">In the Federation</span>Six fields side by side, never merged; no node is ranked against another.</p>
+                            <div class="gb-zelle"><span class="gb-lab">Assessment</span><div class="mk-row"><button type="button" aria-haspopup="dialog" class="mk mk-belegt" onclick="openTraegt(5)">supported as a measurement method</button><button type="button" aria-haspopup="dialog" class="mk mk-im-labor" onclick="openTraegt(5)">Whether it serves for steering: to be settled in a laboratory</button></div></div>
+                        </div>
+                    </li>
+                    <li class="gb-zeile">
+                        <a class="gb-titel inline-link" href="#m6"><span class="gb-n">6</span>Help needs no money, only visibility.</a>
+                        <div class="gb-zellen">
+                            <p class="gb-zelle"><span class="gb-lab">Today</span>Need becomes visible only once someone can pay for it.</p>
+                            <p class="gb-zelle"><span class="gb-lab">In the Federation</span>Shortage is shown openly; other places help with material and work — without debt.</p>
+                            <div class="gb-zelle"><span class="gb-lab">Assessment</span><div class="mk-row"><button type="button" aria-haspopup="dialog" class="mk mk-belegt" onclick="openTraegt(6)">supported at small scale</button><button type="button" aria-haspopup="dialog" class="mk mk-im-labor" onclick="openTraegt(6)">At large scale the most open question of the whole design</button></div></div>
+                        </div>
+                    </li>
+                    <li class="gb-zeile">
+                        <a class="gb-titel inline-link" href="#m7"><span class="gb-n">7</span>The transition is carried by a fund that abolishes itself.</a>
+                        <div class="gb-zellen">
+                            <p class="gb-zelle"><span class="gb-lab">Today</span>Infrastructure belongs to owners who expect a return.</p>
+                            <p class="gb-zelle"><span class="gb-lab">In the Federation</span>A fund converts capital irrevocably into commons — and then abolishes itself.</p>
+                            <div class="gb-zelle"><span class="gb-lab">Assessment</span><div class="mk-row"><button type="button" aria-haspopup="dialog" class="mk mk-belegt" onclick="openTraegt(7)">building blocks supported</button><button type="button" aria-haspopup="dialog" class="mk mk-im-labor" onclick="openTraegt(7)">Order of magnitude and capital raising: to be settled in a laboratory</button></div></div>
+                        </div>
+                    </li>
+                    <li class="gb-zeile">
+                        <a class="gb-titel inline-link" href="#m8"><span class="gb-n">8</span>What the Earth gains.</a>
+                        <div class="gb-zellen">
+                            <p class="gb-zelle"><span class="gb-lab">Today</span>On course for around four degrees of warming.</p>
+                            <p class="gb-zelle"><span class="gb-lab">In the Federation</span>1.8 degrees in 2100, forests at the level of 1900.</p>
+                            <div class="gb-zelle"><span class="gb-lab">Assessment</span><div class="mk-row"><button type="button" aria-haspopup="dialog" class="mk mk-belegt" onclick="openTraegt(8)">target figures supported as an ambitious, declared scenario</button><button type="button" aria-haspopup="dialog" class="mk mk-nicht-testbar" onclick="openTraegt(8)">The distribution key: not testable in a laboratory</button></div></div>
+                        </div>
+                    </li>
+                    <li class="gb-zeile">
+                        <a class="gb-titel inline-link" href="#m9"><span class="gb-n">9</span>What the people gain.</a>
+                        <div class="gb-zellen">
+                            <p class="gb-zelle"><span class="gb-lab">Today</span>Around 2,100 working hours per working person a year, global average.</p>
+                            <p class="gb-zelle"><span class="gb-lab">In the Federation</span>Around 1,000 — gains in productivity flow into time, not consumption.</p>
+                            <div class="gb-zelle"><span class="gb-lab">Assessment</span><div class="mk-row"><button type="button" aria-haspopup="dialog" class="mk mk-belegt" onclick="openTraegt(9)">direction supported</button><button type="button" aria-haspopup="dialog" class="mk mk-im-labor" onclick="openTraegt(9)">The target figure: to be settled in a laboratory</button></div></div>
+                        </div>
+                    </li>
+                    <li class="gb-zeile">
+                        <a class="gb-titel inline-link" href="#m10"><span class="gb-n">10</span>It grows node by node — across four generations.</a>
+                        <div class="gb-zellen">
+                            <p class="gb-zelle"><span class="gb-lab">Today</span>A change of system is thought of as a matter of decrees or upheavals.</p>
+                            <p class="gb-zelle"><span class="gb-lab">In the Federation</span>Voluntary, open to leave at any time, without investor protection — over four generations.</p>
+                            <div class="gb-zelle"><span class="gb-lab">Assessment</span><div class="mk-row"><button type="button" aria-haspopup="dialog" class="mk mk-belegt" onclick="openTraegt(10)">method supported</button><button type="button" aria-haspopup="dialog" class="mk mk-im-labor" onclick="openTraegt(10)">Four generations: to be settled in a laboratory, historically burdened</button></div></div>
+                        </div>
+                    </li>
                 </ol>
-            </nav>
+                <p class="gb-fuss">None of the ten principles is refuted by present knowledge. Three questions no laboratory can answer — they stand in «<a href="#" class="inline-link" onclick="goToSection('traegt','g-offen'); return false;">What Holds</a>».</p>
+            </section>
 
             <span class="sec-anchor" id="m1" aria-hidden="true"></span>
             <div class="manifest-point">
@@ -3361,9 +3849,10 @@
 
             <h2 class="lang-de">Was ein Labor messen müsste</h2>
             <h2 class="lang-en hidden">What a laboratory would have to measure</h2>
-            <ul class="lang-de"><li>Vergleichsregionen**, die ähnlich sind, aber ohne das Regelwerk leben — sonst weiss man nie, was die Föderation bewirkt hat und was ohnehin geschehen wäre.</li><li>Vorab festgelegte Messgrössen**: Energie und Material pro Kopf, Emissionen, Arbeitsstunden, Gesundheit, Bildungsteilnahme, Qualität der Beratung, Aufbau- und Unterhaltskosten.</li><li>Nicht die Bleibequote, sondern die Gründe des Bleibens.** Wer freiwillig kommt, bleibt eher — das sagt wenig über alle anderen.</li><li>Zeit.** Zehn bis fünfzehn Jahre für die meisten Fragen. Für den Generationenwechsel mehr.</li><li>Offene Daten**, damit jeder nachrechnen kann.</li></ul>
-            <ul class="lang-en hidden"><li>Comparison regions** that are similar but live without the rulebook — otherwise one never knows what the Federation brought about and what would have happened anyway.</li><li>Metrics fixed in advance:** energy and material per head, emissions, working hours, health, participation in education, quality of deliberation, construction and upkeep costs.</li><li>Not the retention rate, but the reasons for staying.** Whoever comes voluntarily is more likely to stay — that says little about everyone else.</li><li>Time.** Ten to fifteen years for most questions. For the change of generations, more.</li><li>Open data,** so that anyone can check the arithmetic.</li></ul>
+            <ul class="lang-de"><li><strong>Vergleichsregionen</strong>, die ähnlich sind, aber ohne das Regelwerk leben — sonst weiss man nie, was die Föderation bewirkt hat und was ohnehin geschehen wäre.</li><li><strong>Vorab festgelegte Messgrössen</strong>: Energie und Material pro Kopf, Emissionen, Arbeitsstunden, Gesundheit, Bildungsteilnahme, Qualität der Beratung, Aufbau- und Unterhaltskosten.</li><li><strong>Nicht die Bleibequote, sondern die Gründe des Bleibens.</strong> Wer freiwillig kommt, bleibt eher — das sagt wenig über alle anderen.</li><li><strong>Zeit.</strong> Zehn bis fünfzehn Jahre für die meisten Fragen. Für den Generationenwechsel mehr.</li><li><strong>Offene Daten</strong>, damit jeder nachrechnen kann.</li></ul>
+            <ul class="lang-en hidden"><li><strong>Comparison regions</strong> that are similar but live without the rulebook — otherwise one never knows what the Federation brought about and what would have happened anyway.</li><li><strong>Metrics fixed in advance:</strong> energy and material per head, emissions, working hours, health, participation in education, quality of deliberation, construction and upkeep costs.</li><li><strong>Not the retention rate, but the reasons for staying.</strong> Whoever comes voluntarily is more likely to stay — that says little about everyone else.</li><li><strong>Time.</strong> Ten to fifteen years for most questions. For the change of generations, more.</li><li><strong>Open data,</strong> so that anyone can check the arithmetic.</li></ul>
 
+            <span class="sec-anchor" id="g-offen" aria-hidden="true"></span>
             <h2 class="lang-de">Was kein Labor beantworten kann</h2>
             <h2 class="lang-en hidden">What no laboratory can answer</h2>
             <p class="lang-de">Drei Fragen bleiben auch nach dem besten Versuch offen, weil sie die ganze Welt betreffen: ob eine Gesellschaft <em>vollständig</em> ohne Preise koordinieren kann; wie ein Weltbudget gerecht verteilt wird; und wie eine Föderation ohne Armee, ohne Sanktionsmittel gegen Staaten und ohne Schutz vor Trittbrettfahrern in einer Welt besteht, die all das kennt. Die dritte Frage behandelt keines der Werkstattpapiere als gelöst. Der Roman löst sie durch seine Zeitachse — er erzählt eine Welt, in der das Aussen zerfällt, während das Innen wächst. Das ist eine erzählerische Setzung, kein Entwurfsargument; das Fundament sagt das selbst.</p>
@@ -3747,6 +4236,7 @@
         <strong>Eintrag Null / Entry Zero</strong> · © 2026 Martin U G P ·
         <span class="lang-de"><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de" target="_blank" rel="noopener">Lizenz CC BY-NC-SA 4.0</a></span><span class="lang-en hidden"><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en" target="_blank" rel="noopener">Licence CC BY-NC-SA 4.0</a></span> ·
         <span class="lang-de">Kontakt: </span><span class="lang-en hidden">Contact: </span><a href="mailto:entry.zero@proton.me">entry.zero@proton.me</a> ·
+        <a href="https://martinugp.substack.com" target="_blank" rel="me noopener">Substack</a> ·
         <button type="button" class="footer-link" onclick="document.getElementById('privacy-dialog').showModal()">
             <span class="lang-de">Datenschutzhinweis</span><span class="lang-en hidden">Privacy Notice</span>
         </button>
@@ -4209,7 +4699,7 @@
         window.addEventListener("resize", updateNavHeight);
 
         // ---- Einstufungen aus «Was trägt — und was ein Labor erst zeigen muss» ----
-        const TRAEGT = {"1": {"de": {"titel": "Zählen, was verbraucht wird, nicht was es kostet", "marker": [{"text": "belegt", "kat": "belegt"}], "begr": "Dass der Preis ein schlechtes Mass für Wohlstand ist, wissen Ökonomen seit Jahrzehnten. Eine Kommission unter den Nobelpreisträgern Joseph Stiglitz und Amartya Sen hat 2009 empfohlen, Fortschritt nicht mehr am Bruttoinlandsprodukt allein zu messen. Stunden, Kilowattstunden, Hektaren und Tonnen zu zählen — das nennt die Wissenschaft «physische Rechnungslegung» und tut es längst.", "note": "Offen ist nicht das Zählen, sondern ob man eine ganze Wirtschaft allein damit steuern kann (siehe Grundsatz 6)."}, "en": {"titel": "Counting what is consumed, not what it costs", "marker": [{"text": "supported", "kat": "belegt"}], "begr": "That price is a poor measure of prosperity has been known to economists for decades. A commission under the Nobel laureates Joseph Stiglitz and Amartya Sen recommended in 2009 that progress no longer be measured by gross domestic product alone. Counting hours, kilowatt hours, hectares and tonnes — science calls this «physical accounting» and has long done it.", "note": "What is open is not the counting, but whether a whole economy can be steered by it alone (see Principle 6)."}, "vert": null}, "2": {"de": {"titel": "Ein Netz aus Orten, keine befehlende Mitte", "marker": [{"text": "Bauprinzip belegt", "kat": "belegt"}, {"text": "Ob es im Grossen trägt: im Labor zu klären", "kat": "im-labor"}], "begr": "Die Nobelpreisträgerin Elinor Ostrom hat in jahrzehntelanger Feldforschung gezeigt, dass Gemeinschaften ihre gemeinsamen Güter — Wälder, Fischgründe, Bewässerungssysteme — sehr wohl selbst verwalten können, ohne Staat und ohne Markt. Sie hat auch beschrieben, wie: in überschaubaren Einheiten, die sich zu grösseren Verbünden schachteln. Genau so ist die Föderation gebaut. Ostrom hat aber auch gewarnt: Es gibt kein Patentrezept. Drei Dinge weiss die Forschung, die der Entwurf ernst nehmen muss. Erstens: Menschen können sich nur mit rund 150 anderen wirklich kennen und mit etwa 1500 noch Gesichter zuordnen (Robin Dunbar). Ein Knoten von wenigen tausend Menschen ist deshalb ein Ort des *Erkennens*, nicht des engen Kennens — darum spricht das Manifest von Menschen, die «einander erkennen und füreinander einstehen». Das engere Mittragen geschieht in kleineren Kreisen, die keine Instanz sind. Wann ein Knoten zu gross wird, legt keine Regel fest; seine eigene Bilanz zeigt es, und dann teilt er sich. Ob dieses Signal rechtzeitig anschlägt — und ob ein Knoten, dessen Beratung schon erlahmt, die Kraft zur Teilung noch hat —, ist eine der Fragen, die nur ein Labor beantwortet. Zweitens: Beratung, bis eine Entscheidung getragen wird, funktioniert in kleinen Runden. Ein Verbund aus 300 Knoten kann nicht mehr alle miteinander reden lassen; dort wird aus Beratung Delegation. Das Fundament sagt das offen. Drittens: Auch wo jede Entscheidung offen im Register steht, bleibt unsichtbar, was in Freundeskreisen und Beziehungsnetzen *vorher* schon feststand. Die Soziologin Jo Freeman hat 1972 gezeigt, dass Gruppen ohne formale Macht nicht machtfrei sind, sondern unsichtbare Macht haben. Der Roman macht genau diese Lücke zu seinem Hauptkonflikt.", "note": ""}, "en": {"titel": "A network of places, no commanding centre", "marker": [{"text": "building principle supported", "kat": "belegt"}, {"text": "Whether it holds at scale: to be settled in a laboratory", "kat": "im-labor"}], "begr": "The Nobel laureate Elinor Ostrom showed, in decades of field research, that communities can indeed manage their common goods themselves — forests, fisheries, irrigation systems — without state and without market. She also described how: in surveyable units that nest into larger unions. That is exactly how the Federation is built. But Ostrom also warned: there is no patent recipe. Research knows three things the design must take seriously. First: people can truly know only around 150 others, and still place the faces of about 1,500 (Robin Dunbar). A node of a few thousand people is therefore a place of recognizing, not of close knowing — which is why the manifesto speaks of people who «recognize one another and stand up for one another». The closer carrying happens in smaller circles that are not an authority. When a node grows too large is fixed by no rule; its own balance shows it, and then it divides. Whether that signal sounds in time — and whether a node whose deliberation is already faltering still has the strength to divide — is one of the questions only a laboratory answers. Second: deliberation until a decision is carried works in small rounds. A union of 300 nodes can no longer let everyone speak with everyone; there, deliberation becomes delegation. The Foundation says so openly. Third: even where every decision stands open in the Register, what was already settled in circles of friends and networks of relationships remains invisible. The sociologist Jo Freeman showed in 1972 that groups without formal power are not free of power, but hold invisible power. The novel makes precisely this gap its central conflict.", "note": ""}, "vert": null}, "3": {"de": {"titel": "Niemand muss arbeiten, um essen zu können", "marker": [{"text": "belegt für Einzelpersonen und mittlere Fristen", "kat": "belegt"}, {"text": "Langzeitwirkung auf ganze Gemeinschaften: im Labor zu klären", "kat": "im-labor"}], "begr": "Das ist der Grundsatz, zu dem die meisten Menschen spontan sagen: Dann arbeitet doch keiner mehr. Die Forschung sagt etwas anderes. Die grösste Studie zu bedingungslosem Einkommen — 3000 Menschen in den USA, drei Jahre lang, 1000 Dollar im Monat, veröffentlicht 2024 — fand: Die Empfänger arbeiteten pro Woche gut eine Stunde weniger. Nicht null Stunden. Eine Stunde. Ein Überblick über 38 Studien weltweit fand nirgends einen nennenswerten Rückzug aus der Arbeit. Das finnische Experiment zeigte mehr Wohlbefinden bei gleicher Beschäftigung. Was die Forschung *nicht* zeigt: was über Jahrzehnte geschieht, wenn eine ganze Gemeinschaft so lebt, nicht einzelne Personen für drei Jahre.", "note": ""}, "en": {"titel": "No one has to work in order to eat", "marker": [{"text": "supported for individuals and medium terms", "kat": "belegt"}, {"text": "Long-term effect on whole communities: to be settled in a laboratory", "kat": "im-labor"}], "begr": "This is the principle to which most people spontaneously say: then nobody will work any more. The research says otherwise. The largest study on unconditional income — 3,000 people in the USA, three years, 1,000 dollars a month, published in 2024 — found: recipients worked a good hour less per week. Not zero hours. One hour. A review of 38 studies worldwide found no appreciable withdrawal from work anywhere. The Finnish experiment showed greater well-being at unchanged employment. What the research does not show: what happens over decades when a whole community lives this way, rather than individuals for three years.", "note": ""}, "vert": null}, "4": {"de": {"titel": "Das Genug, nicht das Minimum", "marker": [{"text": "belegt als Konzept und Grössenordnung", "kat": "belegt"}, {"text": "Wie der Korb konkret aussieht und ob Menschen eine Obergrenze akzeptieren: im Labor zu klären", "kat": "im-labor"}], "begr": "Wie viel braucht ein Mensch für ein gutes Leben? Ein Forschungsteam um Joel Millward-Hopkins und Julia Steinberger hat das 2020 ausgerechnet: rund 15 Gigajoule Energie pro Person und Jahr — etwa ein Zehntel dessen, was ein Mensch in der Schweiz heute verbraucht — reichen für Wohnung, Wärme, Ernährung, Gesundheit, Bildung, Mobilität und Kommunikation für alle Menschen auf der Erde. Voraussetzung ist der Einsatz der besten verfügbaren Technik. Dass der Korb der Föderation aus dem realen Warenkorb der Schweizer Sozialhilfe abgeleitet ist und «mitwächst», entspricht dem, was die Armutsforschung seit Peter Townsend weiss: Dazugehören bemisst sich am Üblichen einer Gesellschaft, nicht an einer festen Schwelle. Den Begriff des Genug — nicht das Minimum — entnimmt der Entwurf der UN-Roadmap «Eradicating Poverty Beyond Growth» von 2026. Auch sie ist, wie der Global Justice Report, eine Position in einer laufenden Debatte, nicht deren Ergebnis.", "note": ""}, "en": {"titel": "The Enough, not the minimum", "marker": [{"text": "supported as concept and order of magnitude", "kat": "belegt"}, {"text": "What the basket looks like in detail, and whether people accept a ceiling: to be settled in a laboratory", "kat": "im-labor"}], "begr": "How much does a person need for a good life? A research team around Joel Millward-Hopkins and Julia Steinberger calculated this in 2020: around 15 gigajoules of energy per person per year — about a tenth of what a person in Switzerland consumes today — suffices for housing, warmth, nutrition, health, education, mobility and communication for every human being on Earth. The precondition is the use of the best available technology. That the Federation's basket is derived from the real provision basket of Swiss social assistance and «grows along» corresponds to what poverty research has known since Peter Townsend: belonging is measured against what is customary in a society, not against a fixed threshold. The design takes the notion of the Enough — not the minimum — from the UN roadmap «Eradicating Poverty Beyond Growth» of 2026. It too is, like the Global Justice Report, a position in an ongoing debate, not its result.", "note": ""}, "vert": null}, "5": {"de": {"titel": "Erfolg wird berichtet, nicht benotet", "marker": [{"text": "belegt als Messmethode", "kat": "belegt"}, {"text": "Ob sie zur Steuerung taugt: im Labor zu klären", "kat": "im-labor"}], "begr": "Die Lebendige Bilanz — sechs Felder nebeneinander, nie zu einer Zahl verrechnet — ist genau das, was die Stiglitz-Sen-Kommission vorgeschlagen hat: ein Armaturenbrett statt einer einzigen Note. Die OECD macht es mit ihrem «Better Life Index» ähnlich, die Ökonomin Kate Raworth mit ihrem «Donut». Zwei Regeln der Bilanz gehen über die übliche Praxis hinaus. Erstens: Versorgung wird an den am schlechtesten Versorgten gemessen, nie am Durchschnitt — und zwar mit einem Verfahren, das die UNO für ihren Armutsindex benutzt. Die Messung hat eine bewusste Grenze: In einem Knoten von einigen hundert Menschen würde eine Zahl über die Schwächsten faktisch Namen nennen. Darum wird sie erst ab einer Mindestgrösse berichtet und sonst auf der Ebene des Verbunds gebildet; wie hoch diese Schwelle liegt, muss ein Labor vor der ersten Messung festlegen. Zweitens: Ausgestossenes und wieder eingefangenes CO₂ werden getrennt gebucht und nie gegeneinander verrechnet, damit ein Versprechen für morgen nicht die Verschmutzung von heute rechtfertigt. Klimaforscher fordern genau diese Trennung seit 2019 — die meisten realen Klimaziele haben sie nicht. Eine Grenze bleibt: Jedes Messsystem verführt dazu, die Zahl zu frisieren statt die Sache zu verbessern. Die Bilanz schützt sich davor nicht durch ihre Bauweise, sondern durch eine Regel: Kein Knoten wird gegen einen anderen gereiht. Wer niemanden übertreffen muss, hat weniger Grund zu schummeln. Ob das reicht, wird sich zeigen.", "note": ""}, "en": {"titel": "Success is reported, not graded", "marker": [{"text": "supported as a measurement method", "kat": "belegt"}, {"text": "Whether it serves for steering: to be settled in a laboratory", "kat": "im-labor"}], "begr": "The Living Balance — six fields side by side, never merged into a single number — is exactly what the Stiglitz-Sen commission proposed: a dashboard instead of a single grade. The OECD does something similar with its «Better Life Index», the economist Kate Raworth with her «Doughnut». Two rules of the Balance go beyond usual practice. First: provision is measured at the worst-off person, never at the average — and by a procedure the UN uses for its poverty index. The measurement has a deliberate limit: in a node of a few hundred people, a figure about the worst-off would in effect name names. It is therefore reported only above a minimum size, and otherwise formed at the level of the union; how high that threshold lies must be fixed by a laboratory before the first measurement. Second: emitted and recaptured CO₂ are booked separately and never netted against one another, so that a promise for tomorrow cannot justify today's pollution. Climate researchers have demanded precisely this separation since 2019 — most real climate targets do not have it. One limit remains: every measurement system tempts one to dress up the figure instead of improving the matter. The Balance protects itself against this not by its construction but by a rule: no node is ranked against another. Whoever need not outdo anyone has less reason to cheat. Whether that suffices will show.", "note": ""}, "vert": {"de": {"papier": "Die Lebendige Bilanz", "hint": "Ob die Messung der Schwächsten mit der Privatsphäre Einzelner vereinbar bleibt"}, "en": {"papier": "The Living Balance", "hint": "Whether measuring the worst-off remains compatible with the privacy of individuals"}, "ziel": "bilanz"}}, "6": {"de": {"titel": "Hilfe braucht kein Geld, nur Sichtbarkeit", "marker": [{"text": "im Kleinen belegt", "kat": "belegt"}, {"text": "Im Grossen die offenste Frage des ganzen Entwurfs", "kat": "im-labor"}], "begr": "Das ist die härteste Frage des Entwurfs, und das Manifest sagt es selbst. Dass Gemeinschaften ohne Geld füreinander sorgen, wissen Anthropologen seit Marcel Mauss: Gaben werden erinnert, nicht verrechnet. In Nachbarschaften, Dörfern und nach Katastrophen funktioniert das nachweislich. Ob es zwischen Millionen Menschen und Millionen Gütern funktioniert, ist seit hundert Jahren umstritten. Die Ökonomen Ludwig von Mises und Friedrich Hayek haben argumentiert, dass nur Preise das verstreute Wissen darüber bündeln, was gerade knapp ist. Ihre Gegner verweisen darauf, dass Konzerne wie Walmart intern längst ohne Preise planen — nur planen diese Konzerne *innerhalb* eines Marktes, der ihnen die Knappheitsinformation liefert. Dazu kommt ein zweites Problem: Was, wenn jemand nicht beiträgt? Der Entwurf setzt auf Sichtbarkeit statt Sanktion. Die experimentelle Ökonomik (Ernst Fehr, Simon Gächter) hat gezeigt, dass Zusammenarbeit ohne die Möglichkeit, Trittbrettfahrer zu bestrafen, über die Zeit zerfällt — und mit ihr stabil bleibt. Ostroms funktionierende Gemeinschaften kennen alle abgestufte Sanktionen.", "note": "Ein Labor kann prüfen, ob Knoten untereinander ohne Geld auskommen. Ob eine ganze Gesellschaft es kann, kann kein Labor prüfen, solange es mit einer Geldwirtschaft Handel treibt."}, "en": {"titel": "Help needs no money, only visibility", "marker": [{"text": "supported at small scale", "kat": "belegt"}, {"text": "At large scale the most open question of the whole design", "kat": "im-labor"}], "begr": "This is the hardest question of the design, and the manifesto says so itself. That communities care for one another without money has been known to anthropologists since Marcel Mauss: gifts are remembered, not reckoned. In neighbourhoods, villages and after disasters this demonstrably works. Whether it works between millions of people and millions of goods has been disputed for a hundred years. The economists Ludwig von Mises and Friedrich Hayek argued that only prices bundle the scattered knowledge of what is currently scarce. Their opponents point out that corporations such as Walmart have long planned internally without prices — but these corporations plan inside a market that supplies them with the scarcity information. A second problem is added: what if someone does not contribute? The design relies on visibility instead of sanction. Experimental economics (Ernst Fehr, Simon Gächter) has shown that cooperation without the possibility of punishing free riders decays over time — and stays stable with it. Ostrom's functioning communities all know graduated sanctions.", "note": "A laboratory can test whether nodes get by among themselves without money. Whether a whole society can, no laboratory can test as long as it trades with a money economy."}, "vert": {"de": {"papier": "Das Fundament", "hint": "Warum es so schwer ist, ohne Preise zu rechnen"}, "en": {"papier": "The Foundation", "hint": "Why it is so difficult to reckon without prices"}, "ziel": "fundament"}}, "7": {"de": {"titel": "Ein Fonds, der sich selbst abschafft", "marker": [{"text": "Bausteine belegt", "kat": "belegt"}, {"text": "Grössenordnung und Kapitalbeschaffung: im Labor zu klären", "kat": "im-labor"}], "begr": "Die Bausteine gibt es: Bodenstiftungen, die Land dauerhaft dem Markt entziehen; Unternehmen in Verantwortungseigentum; Genossenschaften; gemeinnütziger Wohnungsbau. Sie zeigen, dass man Eigentum unwiderruflich in Gemeingut verwandeln kann. Was es nicht gibt, ist ein Beispiel dafür in der Grösse einer Volkswirtschaft — und keinen Beleg dafür, dass genug Kapitalbesitzer freiwillig auf Rendite verzichten. Das Fundament nennt die Herkunft des Kapitals darum ausdrücklich als ungeklärt und macht sie zu einer der ersten Messgrössen eines Labors: Wie viel lässt sich unter welchen Bedingungen unwiderruflich umwandeln, und wer wandelt um. Wichtig ist, was der Entwurf *nicht* sagt: Er schafft Geld nicht ab. Geld und Stundenverzeichnis laufen jahrzehntelang nebeneinander; Geld verliert in der Föderation seine Rolle für die Versorgung, bleibt aber Recheneinheit im Handel mit der Aussenwelt. Historische Versuche, Geld über Nacht abzuschaffen, sind gescheitert — aber das ist nicht, was hier vorgeschlagen wird. Und ein Detail, das reale Politik oft vergisst: Wer baut, muss auch unterhalten. Ein bis drei Prozent des Wiederbeschaffungswerts jährlich, so die Faustregel für Infrastruktur. Der Fonds finanziert den Bau; den Unterhalt tragen die Stunden.", "note": ""}, "en": {"titel": "A fund that abolishes itself", "marker": [{"text": "building blocks supported", "kat": "belegt"}, {"text": "Order of magnitude and capital raising: to be settled in a laboratory", "kat": "im-labor"}], "begr": "The building blocks exist: land trusts that permanently withdraw land from the market; companies in steward-ownership; cooperatives; non-profit housing. They show that property can be irrevocably converted into commons. What does not exist is an example on the scale of a national economy — and no evidence that enough capital owners will voluntarily forgo return. The Foundation therefore names the origin of the capital expressly as unresolved and makes it one of the first metrics of a laboratory: how much can be irrevocably converted, under what conditions, and who converts. What matters is what the design does not say: it does not abolish money. Money and the hours, the ledger of work performed, run side by side for decades; in the Federation money loses its role for provision, but remains a unit of account in trade with the outside world. Historical attempts to abolish money overnight have failed — but that is not what is proposed here. And a detail that real politics often forgets: whoever builds must also maintain. One to three per cent of replacement value annually, so the rule of thumb for infrastructure. The fund finances the building; the hours carry the upkeep.", "note": ""}, "vert": {"de": {"papier": "Die Lebendige Bilanz", "hint": "Was ein Laborprogramm kosten und aushalten müsste — Kapital und Unterhalt"}, "en": {"papier": "The Living Balance", "hint": "What a laboratory programme would have to cost and endure — capital and upkeep"}, "ziel": "bilanz"}}, "8": {"de": {"titel": "Was die Erde davon hat", "marker": [{"text": "Zielgrössen belegt als ehrgeiziges, deklariertes Szenario", "kat": "belegt"}, {"text": "Der Verteilungsschlüssel: nicht im Labor testbar, weil er die ganze Welt betrifft", "kat": "nicht-testbar"}], "begr": "Die Zahlen — 1,8 Grad im Jahr 2100, Wälder auf dem Stand von 1900 — hat die Föderation nicht erfunden. Sie stammen aus dem *Global Justice Report* 2026, den das World Inequality Lab um Thomas Piketty und Lucas Chancel im Juni 2026 veröffentlicht hat. Der Report rechnet vor, dass ein gutes Leben für alle innerhalb der Belastungsgrenzen der Erde möglich ist — und sagt selbst, dass nicht Technik, sondern «politische Wahl» das Hindernis sei. Diese Ziele haben Bedingungen, die man kennen muss. Der Klimapfad setzt einen schnellen Ausstieg aus fossilen Energien voraus *und* dass ein Teil des CO₂ wieder aus der Luft geholt wird — mit Technik, deren Skalierbarkeit umstritten ist. Die Wälder wachsen nur, wenn Rodung stoppt und deutlich weniger Fleisch gegessen wird, weil Weideland frei werden muss. Und der Report ist selbst Gegenstand fachlicher Kritik. Eine Lehre des Romans ist wissenschaftlich besonders gut begründet: Viele gehaltene örtliche Grenzen ergeben kein gehaltenes Ganzes. Ein Klimabudget ist eine endliche Gesamtmenge; sie muss von oben gesetzt und verteilt werden. Wie man sie *gerecht* verteilt — nach Köpfen, nach Geschichte, nach Fähigkeit — ist die Frage, an der die reale Klimapolitik bisher scheitert. Der Entwurf neigt der Verteilung nach Köpfen zu, weil sie zu seiner Gerechtigkeitsdimension passt; festgelegt hat er sie nicht.", "note": ""}, "en": {"titel": "What the Earth gains", "marker": [{"text": "target figures supported as an ambitious, declared scenario", "kat": "belegt"}, {"text": "The distribution key: not testable in a laboratory, because it concerns the whole world", "kat": "nicht-testbar"}], "begr": "The figures — 1.8 degrees in the year 2100, forests at the level of 1900 — the Federation did not invent. They come from the Global Justice Report 2026, which the World Inequality Lab around Thomas Piketty and Lucas Chancel published in June 2026. The report calculates that a good life for all within the Earth's carrying capacity is possible — and says itself that the obstacle is not technology but «political choice». These targets have conditions one must know. The climate pathway presupposes a rapid exit from fossil energy and that part of the CO₂ is drawn back out of the air — with technology whose scalability is disputed. The forests grow only if clearing stops and considerably less meat is eaten, because pasture must be freed. And the report is itself the object of scholarly criticism. One lesson of the novel is especially well grounded scientifically: many locally held limits do not make a held whole. A climate budget is a finite total; it must be set from above and distributed. How to distribute it fairly — by heads, by history, by capacity — is the question on which real climate policy has so far failed. The design inclines towards distribution by heads, because that fits its dimension of justice; it has not fixed it.", "note": ""}, "vert": {"de": {"papier": "Das Fundament", "hint": "Wie eine Obergrenze für die Erde gerecht verteilt werden könnte — die «Aggregationslücke»"}, "en": {"papier": "The Foundation", "hint": "How a ceiling for the Earth might be fairly distributed — the «aggregation gap»"}, "ziel": "fundament"}}, "9": {"de": {"titel": "Tausend Arbeitsstunden im Jahr", "marker": [{"text": "Richtung belegt", "kat": "belegt"}, {"text": "Der Zielwert: im Labor zu klären", "kat": "im-labor"}], "begr": "Auch diese Zahl kommt aus dem *Global Justice Report*: von heute rund 2100 auf 1000 Stunden pro Erwerbstätigem bis 2100. Zum Vergleich: In Deutschland sind es heute rund 1340 Stunden, in der Schweiz und den USA etwa 1800. Die Richtung ist belegt. Die grösste Studie zur Vier-Tage-Woche — fast 3000 Beschäftigte in 141 Firmen in sechs Ländern, veröffentlicht 2025 in *Nature Human Behaviour* — fand weniger Erschöpfung, bessere Gesundheit und keine Einbusse an Produktivität. Aber: sechs Monate, freiwillige Firmen, meist kleine Dienstleister. Von dort bis zu einer halbierten Arbeitszeit für alle ist ein weiter Weg. Ein bekanntes Risiko: Wer mehr freie Zeit hat, konsumiert oft mehr. Der Entwurf antwortet darauf nicht mit Effizienz, sondern mit einer harten Obergrenze für die Biosphäre — was wieder auf Grundsatz 8 zurückführt.", "note": ""}, "en": {"titel": "A thousand working hours a year", "marker": [{"text": "direction supported", "kat": "belegt"}, {"text": "The target figure: to be settled in a laboratory", "kat": "im-labor"}], "begr": "This figure too comes from the Global Justice Report: from around 2,100 today to 1,000 hours per working person by 2100. For comparison: in Germany it is around 1,340 hours today, in Switzerland and the USA about 1,800. The direction is supported. The largest study on the four-day week — almost 3,000 employees in 141 firms across six countries, published in 2025 in *Nature Human Behaviour* — found less exhaustion, better health and no loss of productivity. But: six months, firms that took part voluntarily, mostly small service providers. From there to halved working time for everyone is a long way. A known risk: whoever has more free time often consumes more. The design answers this not with efficiency but with a hard ceiling for the biosphere — which leads back again to Principle 8.", "note": ""}, "vert": null}, "10": {"de": {"titel": "Knoten für Knoten, vier Generationen", "marker": [{"text": "Methode belegt", "kat": "belegt"}, {"text": "Vier Generationen: im Labor zu klären, historisch belastet", "kat": "im-labor"}], "begr": "Dass man neue Gesellschaftsformen in abgegrenzten Zonen erprobt, ist eine anerkannte Methode — in der Wissenschaft heisst das Reallabor. Sie hat eine belastete Geschichte: Manche Sonderzonen, etwa Próspera in Honduras, sind zu Recht in der Kritik, weil sie Demokratie einschränken und Investoren schützen. Die Föderation unterscheidet sich in drei Punkten: Sie ist freiwillig, jederzeit verlassbar und kennt keinen Investorenschutz. Die schwerste Prüfung ist nicht das erste Jahrzehnt, sondern der Generationenwechsel. Die israelischen Kibbuzim, jahrzehntelang das erfolgreichste Beispiel gelebter Gütergemeinschaft, haben sie ab den 1980er-Jahren mehrheitlich aufgegeben — nicht weil sie scheiterten, sondern weil die Kinder anders wählten als die Gründer. Der Roman spielt genau diesen Übergang durch. Ein reales Programm müsste ihn messen, und das dauert Jahrzehnte.", "note": ""}, "en": {"titel": "Node by node, four generations", "marker": [{"text": "method supported", "kat": "belegt"}, {"text": "Four generations: to be settled in a laboratory, historically burdened", "kat": "im-labor"}], "begr": "That new forms of society are tried out in demarcated zones is a recognized method — science calls it a real-world laboratory. It has a burdened history: some special zones, such as Próspera in Honduras, are rightly criticized for restricting democracy and protecting investors. The Federation differs in three points: it is voluntary, can be left at any time, and knows no investor protection. The severest test is not the first decade but the change of generations. The Israeli kibbutzim, for decades the most successful example of lived communal ownership, largely gave it up from the 1980s onward — not because they failed, but because the children chose differently from the founders. The novel plays through exactly this transition. A real programme would have to measure it, and that takes decades.", "note": ""}, "vert": {"de": {"papier": "Die Lebendige Bilanz", "hint": "Was ein Laborprogramm messen müsste — Vergleichsregionen und Generationenwechsel"}, "en": {"papier": "The Living Balance", "hint": "What a laboratory programme would have to measure — comparison regions and the change of generations"}, "ziel": "bilanz"}}};
+        const TRAEGT = {"1": {"de": {"titel": "Zählen, was verbraucht wird, nicht was es kostet", "marker": [{"text": "belegt", "kat": "belegt"}]}, "en": {"titel": "Counting what is consumed, not what it costs", "marker": [{"text": "supported", "kat": "belegt"}]}, "vert": null}, "2": {"de": {"titel": "Ein Netz aus Orten, keine befehlende Mitte", "marker": [{"text": "Bauprinzip belegt", "kat": "belegt"}, {"text": "Ob es im Grossen trägt: im Labor zu klären", "kat": "im-labor"}]}, "en": {"titel": "A network of places, no commanding centre", "marker": [{"text": "building principle supported", "kat": "belegt"}, {"text": "Whether it holds at scale: to be settled in a laboratory", "kat": "im-labor"}]}, "vert": null}, "3": {"de": {"titel": "Niemand muss arbeiten, um essen zu können", "marker": [{"text": "belegt für Einzelpersonen und mittlere Fristen", "kat": "belegt"}, {"text": "Langzeitwirkung auf ganze Gemeinschaften: im Labor zu klären", "kat": "im-labor"}]}, "en": {"titel": "No one has to work in order to eat", "marker": [{"text": "supported for individuals and medium terms", "kat": "belegt"}, {"text": "Long-term effect on whole communities: to be settled in a laboratory", "kat": "im-labor"}]}, "vert": null}, "4": {"de": {"titel": "Das Genug, nicht das Minimum", "marker": [{"text": "belegt als Konzept und Grössenordnung", "kat": "belegt"}, {"text": "Wie der Korb konkret aussieht und ob Menschen eine Obergrenze akzeptieren: im Labor zu klären", "kat": "im-labor"}]}, "en": {"titel": "The Enough, not the minimum", "marker": [{"text": "supported as concept and order of magnitude", "kat": "belegt"}, {"text": "What the basket looks like in detail, and whether people accept a ceiling: to be settled in a laboratory", "kat": "im-labor"}]}, "vert": null}, "5": {"de": {"titel": "Erfolg wird berichtet, nicht benotet", "marker": [{"text": "belegt als Messmethode", "kat": "belegt"}, {"text": "Ob sie zur Steuerung taugt: im Labor zu klären", "kat": "im-labor"}]}, "en": {"titel": "Success is reported, not graded", "marker": [{"text": "supported as a measurement method", "kat": "belegt"}, {"text": "Whether it serves for steering: to be settled in a laboratory", "kat": "im-labor"}]}, "vert": {"de": {"papier": "Die Lebendige Bilanz", "hint": "Ob die Messung der Schwächsten mit der Privatsphäre Einzelner vereinbar bleibt"}, "en": {"papier": "The Living Balance", "hint": "Whether measuring the worst-off remains compatible with the privacy of individuals"}, "ziel": "bilanz"}}, "6": {"de": {"titel": "Hilfe braucht kein Geld, nur Sichtbarkeit", "marker": [{"text": "im Kleinen belegt", "kat": "belegt"}, {"text": "Im Grossen die offenste Frage des ganzen Entwurfs", "kat": "im-labor"}]}, "en": {"titel": "Help needs no money, only visibility", "marker": [{"text": "supported at small scale", "kat": "belegt"}, {"text": "At large scale the most open question of the whole design", "kat": "im-labor"}]}, "vert": {"de": {"papier": "Das Fundament", "hint": "Warum es so schwer ist, ohne Preise zu rechnen"}, "en": {"papier": "The Foundation", "hint": "Why it is so difficult to reckon without prices"}, "ziel": "fundament"}}, "7": {"de": {"titel": "Ein Fonds, der sich selbst abschafft", "marker": [{"text": "Bausteine belegt", "kat": "belegt"}, {"text": "Grössenordnung und Kapitalbeschaffung: im Labor zu klären", "kat": "im-labor"}]}, "en": {"titel": "A fund that abolishes itself", "marker": [{"text": "building blocks supported", "kat": "belegt"}, {"text": "Order of magnitude and capital raising: to be settled in a laboratory", "kat": "im-labor"}]}, "vert": {"de": {"papier": "Die Lebendige Bilanz", "hint": "Was ein Laborprogramm kosten und aushalten müsste — Kapital und Unterhalt"}, "en": {"papier": "The Living Balance", "hint": "What a laboratory programme would have to cost and endure — capital and upkeep"}, "ziel": "bilanz"}}, "8": {"de": {"titel": "Was die Erde davon hat", "marker": [{"text": "Zielgrössen belegt als ehrgeiziges, deklariertes Szenario", "kat": "belegt"}, {"text": "Der Verteilungsschlüssel: nicht im Labor testbar, weil er die ganze Welt betrifft", "kat": "nicht-testbar"}]}, "en": {"titel": "What the Earth gains", "marker": [{"text": "target figures supported as an ambitious, declared scenario", "kat": "belegt"}, {"text": "The distribution key: not testable in a laboratory, because it concerns the whole world", "kat": "nicht-testbar"}]}, "vert": {"de": {"papier": "Das Fundament", "hint": "Wie eine Obergrenze für die Erde gerecht verteilt werden könnte — die «Aggregationslücke»"}, "en": {"papier": "The Foundation", "hint": "How a ceiling for the Earth might be fairly distributed — the «aggregation gap»"}, "ziel": "fundament"}}, "9": {"de": {"titel": "Tausend Arbeitsstunden im Jahr", "marker": [{"text": "Richtung belegt", "kat": "belegt"}, {"text": "Der Zielwert: im Labor zu klären", "kat": "im-labor"}]}, "en": {"titel": "A thousand working hours a year", "marker": [{"text": "direction supported", "kat": "belegt"}, {"text": "The target figure: to be settled in a laboratory", "kat": "im-labor"}]}, "vert": null}, "10": {"de": {"titel": "Knoten für Knoten, vier Generationen", "marker": [{"text": "Methode belegt", "kat": "belegt"}, {"text": "Vier Generationen: im Labor zu klären, historisch belastet", "kat": "im-labor"}]}, "en": {"titel": "Node by node, four generations", "marker": [{"text": "method supported", "kat": "belegt"}, {"text": "Four generations: to be settled in a laboratory, historically burdened", "kat": "im-labor"}]}, "vert": {"de": {"papier": "Die Lebendige Bilanz", "hint": "Was ein Laborprogramm messen müsste — Vergleichsregionen und Generationenwechsel"}, "en": {"papier": "The Living Balance", "hint": "What a laboratory programme would have to measure — comparison regions and the change of generations"}, "ziel": "bilanz"}}};
 
         const TRAEGT_PAPIER = {
             fundament: { de: 'Das Fundament (Kapitel 3 des Sammelbands)', en: 'The Foundation (chapter 3 of the collected volume)', ziel: ['grundlagen','g-sammelband'] },
@@ -4226,8 +4716,18 @@
             document.getElementById('td-title').textContent = d.titel;
             document.getElementById('td-marker').innerHTML =
                 d.marker.map(m => '<span class="mk mk-' + m.kat + '">' + m.text + '</span>').join('');
-            let body = d.begr.split(/\n\n+/).map(p => '<p>' + p + '</p>').join('');
-            if (d.note) { body += '<p class="td-note">' + d.note + '</p>'; }
+            // Begruendung und Notiz stehen nur einmal: im Aufklapper
+            // «Begruendung lesen» der Seite «Was traegt» (seit v0.73).
+            let body = '';
+            const anker = document.getElementById('g' + n);
+            const det = anker && anker.nextElementSibling
+                ? anker.nextElementSibling.querySelector('details.g-details') : null;
+            if (det) {
+                det.querySelectorAll('p.lang-' + lang).forEach(function (p) {
+                    body += '<p' + (p.classList.contains('td-note') ? ' class="td-note"' : '') +
+                            '>' + p.innerHTML + '</p>';
+                });
+            }
             document.getElementById('td-body').innerHTML = body;
 
             const vw = document.getElementById('td-vert');

@@ -1,11 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   sitemap.xml — entryzero.vercel.app
-  Fassung v0.1 · 2026-07-22
+  Fassung v0.2 · 2026-12-02
+  v0.2: lastmod nachgefuehrt (index.html v0.72); neu /das-genug/ (das Spiel
+        liegt seit v0.66 als eigene Seite in einem eigenen Ordner).
+  v0.1 (2026-07-22): Erstanlage.
 
-  Die Webseite traegt ihren gesamten Inhalt unter einer Adresse; die vier
-  Rubriken werden im Browser umgeschaltet, nicht nachgeladen. Darum steht hier
-  ein Eintrag und nicht fuenf.
+  Die Webseite traegt ihren gesamten Inhalt unter einer Adresse; die Rubriken
+  werden im Browser umgeschaltet, nicht nachgeladen. Darum steht sie hier
+  mit einem Eintrag. Das Spiel ist eine eigene Seite und steht darum
+  zusaetzlich hier.
 
   /en.html fehlt mit Absicht: die Datei leitet nur weiter und hat keinen
   eigenen Inhalt. Sie bleibt abrufbar (siehe robots.txt), soll aber nicht als
@@ -16,8 +20,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://entryzero.vercel.app/</loc>
-    <lastmod>2026-07-22</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://entryzero.vercel.app/das-genug/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
